@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"arrays","c":"ColeccionAleatoria","l":"getArrayRandom100Values()"},{"p":"arrays","c":"ColeccionAleatoria","l":"getAvarageArray(int[])"}];updateSearchResults();

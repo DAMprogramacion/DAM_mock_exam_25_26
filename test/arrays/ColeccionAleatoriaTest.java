@@ -18,4 +18,13 @@ class ColeccionAleatoriaTest {
         }
         
     }
+
+    @Test
+    void getAvarageArray() {
+        assertEquals(1, ColeccionAleatoria.getAvarageArray(new int[]{1}));
+        assertEquals(1, ColeccionAleatoria.getAvarageArray(new int[]{1,1}));
+        assertEquals(1.5, ColeccionAleatoria.getAvarageArray(new int[]{1,2}));
+        assertEquals(0, ColeccionAleatoria.getAvarageArray(new int[]{}));
+        assertNull(ColeccionAleatoria.getAvarageArray(null));
+    }
 }
